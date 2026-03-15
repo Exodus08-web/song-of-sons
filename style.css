@@ -1,0 +1,29 @@
+body {
+    color:aqua
+}
+body {
+background-color: rgb(13, 98, 172);
+font-family: Arial, Helvetica, sans-serif;
+}
+h1 {
+    color: white;
+}
+h2 {
+    color: rgb(30, 191, 255);
+}
+h3 {
+    color: black;
+}
+h4 {
+    color: lightcoral;
+}
+h5 {
+    color: goldenrod;
+}
+.fade {
+    opacity: 0;
+    transition: opacity 1s;
+}
+.fade.show {
+    opacity: 1;
+}
